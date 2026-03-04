@@ -33,3 +33,19 @@ while is_continue:
                     summa += matrix[r_num][c_num]
 
         print(f"Sum of secondary diagonal is: {summa}")
+
+    elif user_choice == '2':
+        text = input("Enter your string: ")
+
+        vowel_count = 0
+        consonant_count = 0
+
+        for ch in text.lower():
+            if ch.isalpha():
+                if ch in "aeiouy":
+                    vowel_count += 1
+                else:
+                    consonant_count += 1
+
+        print(f"The number of vowels is: {vowel_count}")
+        print(f"The number of consonants is: {consonant_count}")
