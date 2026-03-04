@@ -64,3 +64,17 @@ while is_continue:
 
         N = int(input("Enter your number: "))
         print(f"{N} {'is' if is_prime(N) else 'is not'} a prime number")
+
+    elif user_choice == '4':
+
+        N = int(input("Enter your number: "))
+
+        print(f"Perfect numbers before {N}:")
+
+        for num in range(2, N + 1):
+            divisors_sum = 0
+            for i in range(1, num):
+                if num % i == 0:
+                    divisors_sum += i
+            if divisors_sum == num:
+                print(num)
