@@ -1,0 +1,35 @@
+is_continue = True
+
+while is_continue:
+    print("1 - The sum of the elements\n"
+          "2 - Vowels and consonants\n"
+          "3 - The N number\n"
+          "4 - Perfect numbers up to N\n"
+          "5 - Is N the Armstrong number\n"
+          "6 - N (if odd and even)\n"
+          "7 - exit\n")
+    user_choice = input("Enter action number: ")
+    if user_choice == '1':
+        from random import randint
+
+        rows_number = int(input("Enter rows number: "))
+        columns_number = int(input("Enter columns number: "))
+
+        matrix = []
+
+        for r_num in range(0, rows_number):
+            empty_row = []
+            matrix.append(empty_row)
+            for c_num in range(0, columns_number):
+                elem = randint(0, 100)
+                matrix[r_num].append(elem)
+            print(matrix[r_num])
+
+        summa = 0
+
+        for r_num in range(0, rows_number):
+            for c_num in range(0, columns_number):
+                if r_num + c_num == columns_number - 1:
+                    summa += matrix[r_num][c_num]
+
+        print(f"Sum of secondary diagonal is: {summa}")
