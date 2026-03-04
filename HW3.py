@@ -49,3 +49,18 @@ while is_continue:
 
         print(f"The number of vowels is: {vowel_count}")
         print(f"The number of consonants is: {consonant_count}")
+
+    elif user_choice == '3':
+
+
+        def is_prime(N):
+            if N < 2:
+                return False
+            for i in range(2, int(N ** 0.5) + 1):
+                if N % i == 0:
+                    return False
+            return True
+
+
+        N = int(input("Enter your number: "))
+        print(f"{N} {'is' if is_prime(N) else 'is not'} a prime number")
