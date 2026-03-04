@@ -107,3 +107,10 @@ while is_continue:
             steps += 1
 
         print(f"{N} will turn into 1 in {steps} steps")
+
+    elif user_choice == '7':
+        is_continue = False
+    else:
+        print("No such action!")
+
+    print("=" * 50)
