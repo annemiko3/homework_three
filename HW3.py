@@ -91,3 +91,19 @@ while is_continue:
             print(f"{N} is an Armstrong number")
         else:
             print(f"{N} isn't an Armstrong number")
+
+    elif user_choice == '6':
+
+        N = int(input("Enter your number: "))
+
+        steps = 0
+        current = N
+
+        while current != 1:
+            if current % 2 == 0:
+                current = current // 2
+            else:
+                current = current * 3 + 1
+            steps += 1
+
+        print(f"{N} will turn into 1 in {steps} steps")
