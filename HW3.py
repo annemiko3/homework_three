@@ -78,3 +78,16 @@ while is_continue:
                     divisors_sum += i
             if divisors_sum == num:
                 print(num)
+
+    elif user_choice == '5':
+
+        N = int(input("Enter your number: "))
+        original = N
+
+        num_digits = len(str(N))
+        sum_of_powers = sum(int(digit) ** num_digits for digit in str(N))
+
+        if sum_of_powers == original:
+            print(f"{N} is an Armstrong number")
+        else:
+            print(f"{N} isn't an Armstrong number")
